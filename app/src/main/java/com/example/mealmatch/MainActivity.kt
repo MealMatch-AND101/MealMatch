@@ -1,5 +1,6 @@
 package com.example.mealmatch
 
+import android.content.Intent
 import android.os.Bundle
 import android.view.inputmethod.EditorInfo
 import android.widget.Toast
@@ -35,9 +36,9 @@ class MainActivity : AppCompatActivity() {
             insets
         }
 
-        // Category grid (2 columns)
+        // Category grid (2 columns): tap a category to see its recipes
         categoryAdapter = CategoryAdapter(categories) { category ->
-            Toast.makeText(this, "Category: ${category.name}", Toast.LENGTH_SHORT).show()
+            openResults(ResultsActivity.TYPE_CATEGORY, category.name)
         }
         binding.categoriesRecyclerView.layoutManager = GridLayoutManager(this, 2)
         binding.categoriesRecyclerView.adapter = categoryAdapter
@@ -67,8 +68,15 @@ class MainActivity : AppCompatActivity() {
             return
         }
         val byIngredient = binding.searchTypeToggle.checkedButtonId == R.id.ingredientToggle
-        val type = if (byIngredient) "ingredient" else "name"
-        Toast.makeText(this, "Searching by $type: $query", Toast.LENGTH_SHORT).show()
+        val type = if (byIngredient) ResultsActivity.TYPE_INGREDIENT else ResultsActivity.TYPE_NAME
+        openResults(type, query)
+    }
+
+    private fun openResults(type: String, query: String) {
+        val intent = Intent(this, ResultsActivity::class.java)
+        intent.putExtra(ResultsActivity.EXTRA_TYPE, type)
+        intent.putExtra(ResultsActivity.EXTRA_QUERY, query)
+        startActivity(intent)
     }
 
     private fun loadCategories() {
