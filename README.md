@@ -1,17 +1,17 @@
-# AND101 Milestone 1 - MealMatch
+<!-- (This is a comment) INSTRUCTIONS: Go through this page and fill out any **bolded** entries with their correct values.-->
+
+# AND101 Milestone 2 - MealMatch
 
 Submitted by:
-- Kenny Benton
+- Kenny Benton Jr
 - Layla Love
 - Jordan Williams
 
-Time spent: 6 hours spent in total
+Time spent: 12 hours spent in total
 
 ## Summary
 
-This document provides an overview, project spec, and wireframes for our team's capstone project: An app that helps users find recipes by name, ingredient, or category, view full recipe details, and get a random recipe when they can't decide what to cook.
-
-If we had to describe this milestone in three (3) emojis, they would be: 🍳🧠📱
+This document provides a summary of our project building process for our app, MealMatch
 
 ## Milestone Requirements
 
@@ -19,28 +19,54 @@ If we had to describe this milestone in three (3) emojis, they would be: 🍳�
 
 The following REQUIRED features are completed:
 
-- [x] Creation of GitHub Organization and Group Project Repo
+- [x] Assign features to each member of your group
+- [x] Establish a goal time for completing each feature
 
 The following REQUIRED files are included:
 
-- [x] Included 📄 `brainstorming.md`, which contains:
-  - [x] Our initial brainstorming ideas (6+ ideas)
-  - [x] 5-category evaluation of our top 3 ideas
-  - [x] Final app idea chosen
-- [x] Included 📄 `project_spec.md`, which contains:
-  - [x] App Overview: Description and evaluation
-  - [x] App Spec: User features, Chosen API(s), User Interactions
-  - [x] Wireframe image(s)
+- [ ] Updated 📄 `project_spec.md`, which contains:
+  - [X] App Overview (Milestone 1)
+  - [X] App Spec (Milestone 1)
+  - [x] Checked off 2+ completed features
+  - [ ] 2+ Videos/GIFs of build progress
 
-The following BONUS features are implemented:
-
-- [ ] Added digital wireframe/mockup image(s)
-- [ ] Added a Video/GIF of an interactive prototype
+- [ ] Our 🎥 Demo Video
+  - [ ] We have also added the Demo Video Link to the Group Info Form on the course portal.
 
 The following EXTRA features are implemented:
 
-- [x] Listed the exact TheMealDB API endpoint used for each feature and mapped each one to the user feature it supports
+- [x] Favorites: long-press any recipe to save it with a ♥, view saved recipes on a Favorites screen, and they stay saved after the app closes (SharedPreferences, from the Unit 9 lab)
+- [x] Share button that opens the phone's share sheet with the recipe name, ingredients, and a link
+- [x] "Watch video" button that opens the recipe's YouTube tutorial
+- [x] Name/Ingredient search toggle and keyboard search key support
+- [x] Loading spinners plus "No recipes found" and connection error messages
+- [x] Consistent custom orange theme with Material cards, chips, and buttons across all three screens
+
+## Feature Assignments & Goal Times
+
+| Feature / Task | Assigned To | Goal Date |
+|---|---|---|
+| Project setup, GitHub repo, dependencies | Kenny Benton Jr | Nov 13 |
+| Home screen + category grid (API) | Kenny Benton Jr | Nov 13 |
+| Search by name and ingredient | Kenny Benton Jr | Nov 13 |
+| Results list (RecyclerView) | Kenny Benton Jr | Nov 13 |
+| Recipe detail screen + Surprise Me | Kenny Benton Jr | Nov 13 |
+| Favorites, Share, Watch video (stretch) | Kenny Benton Jr | Nov 13 |
+| Build progress GIFs for project_spec.md | Layla Love | Nov 20 |
+| Demo video (2–4 min) | Layla Love | Nov 25 |
+| App testing + Demo Day presentation prep | Jordan Williams | Nov 27 |
+
+## 🎥 Demo Video
+
+Here's a video that demos all of the app's implemented features:
+
+<!-- Replace VIDEO_ID with the YouTube video's ID once it's uploaded -->
+[![Video Demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+
+VIDEO created with **your chosen video tool**
 
 ## Notes
 
-We chose TheMealDB because it's free, doesn't require a paid API key, and returns recipe photos, ingredients, and instructions, which fits well with the RecyclerView and Glide skills we learned earlier in the course. Our biggest challenge this milestone was narrowing down nine ideas to one, so we used the Mobile, Story, Market, Habit, and Scope criteria to compare our top three before voting.
+All six required features from our Milestone 1 spec are working, plus four stretch features (Favorites list, Favorites screen, Watch video, and Share). The app pulls live data from TheMealDB using OkHttp and Gson, displays recipe lists in RecyclerViews, and loads images with Glide.
+
+Our biggest challenge was setting up the project. Android Studio wouldn't generate the app inside our already-cloned GitHub folder, so we created the project in a fresh folder and moved the repo's git history into it. We also learned that TheMealDB's name search only matches recipe titles, so searching by category or ingredient usually returns more results.
