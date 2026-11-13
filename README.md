@@ -7,7 +7,7 @@ Submitted by:
 - Layla Love
 - Jordan Williams
 
-Time spent: 12 hours spent in total
+Time spent: 7 hours spent in total
 
 ## Summary
 
