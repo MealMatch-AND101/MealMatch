@@ -2,4 +2,13 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- MealMatch theme -->
+    <color name="mm_primary">#E8590C</color>
+    <color name="mm_primary_dark">#B8460A</color>
+    <color name="mm_background">#FFF8F0</color>
+    <color name="mm_card">#FFFFFF</color>
+    <color name="mm_text">#2B2B2B</color>
+    <color name="mm_text_secondary">#6B6B6B</color>
+    <color name="mm_chip">#FFE8D6</color>
 </resources>
