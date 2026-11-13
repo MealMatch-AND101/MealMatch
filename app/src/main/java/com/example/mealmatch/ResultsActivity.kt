@@ -1,9 +1,9 @@
 package com.example.mealmatch
 
+import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
 import android.view.View
-import android.widget.Toast
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
@@ -55,8 +55,11 @@ class ResultsActivity : AppCompatActivity() {
 
         binding.backButton.setOnClickListener { finish() }
 
+        // Tap a recipe to open its details
         mealAdapter = MealAdapter(meals) { meal ->
-            Toast.makeText(this, meal.name, Toast.LENGTH_SHORT).show()
+            val intent = Intent(this, DetailActivity::class.java)
+            intent.putExtra(DetailActivity.EXTRA_MEAL_ID, meal.id)
+            startActivity(intent)
         }
         binding.mealsRecyclerView.layoutManager = LinearLayoutManager(this)
         binding.mealsRecyclerView.adapter = mealAdapter

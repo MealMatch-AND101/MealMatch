@@ -54,8 +54,9 @@ class MainActivity : AppCompatActivity() {
             }
         }
 
+        // Surprise me: open the detail screen with no ID, so it loads a random recipe
         binding.surpriseButton.setOnClickListener {
-            Toast.makeText(this, "Surprise me coming soon", Toast.LENGTH_SHORT).show()
+            startActivity(Intent(this, DetailActivity::class.java))
         }
 
         loadCategories()
