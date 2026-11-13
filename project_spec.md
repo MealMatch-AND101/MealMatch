@@ -11,12 +11,12 @@
 
 ### Description
 
-MealMatch helps users figure out what to cook. Users can search for recipes by name or by an ingredient they already have, browse recipes by category, and open any recipe to see a photo, the ingredient list, and step-by-step instructions. When they can't decide, a "Surprise Me" button pulls up a random recipe for inspiration. Users can also long-press any recipe to save it to their Favorites.
+MealMatch helps users figure out what to cook. Users can search for recipes by name or by an ingredient they already have, browse recipes by category, and open any recipe to see a photo, the ingredient list, and step-by-step instructions. When they can't decide, a "Surprise Me" button pulls up a random recipe for inspiration. Users can also long-press any recipe to save it to their Favorites and share recipes with friends.
 
 ### App Evaluation
 
 - **Category:** Lifestyle / Food
-- **Mobile:** Very mobile-friendly. People usually look up recipes on their phone while they're in the kitchen, and a scrolling list of recipe photos works great on a small screen. Quick actions like tapping a recipe, long-pressing to save it, or hitting "Surprise Me" make it faster than searching on a website.
+- **Mobile:** Very mobile-friendly. People usually look up recipes on their phone while they're in the kitchen, and a scrolling list of recipe photos works great on a small screen. Quick actions like tapping a recipe, long-pressing to save it, sharing it, or hitting "Surprise Me" make it faster than searching on a website.
 - **Story:** The value is easy to understand. Everyone has had the "what am I eating tonight?" moment, and college students especially want quick ideas using what's already in the fridge. Our peers liked the idea right away.
 - **Market:** Large. Anyone who cooks, from students on a budget to busy families planning dinner.
 - **Habit:** Users would likely open it a few times a week when planning meals. Saving favorites gives them a reason to come back to recipes they liked.
@@ -41,7 +41,7 @@ Stretch Features:
 - [x] **User can view their saved Favorites on a separate screen**
 - [ ] **User can filter recipes by cuisine (e.g., Italian, Mexican, Jamaican)**
 - [x] **User can tap a link to watch the recipe's video tutorial**
-- [ ] **User can share a recipe with friends**
+- [x] **User can share a recipe with friends**
 - [ ] **User can switch between light and dark mode**
 
 ### 2. Chosen API(s)
@@ -58,6 +58,7 @@ Stretch Features:
 - **TheMealDB API: Look up meal details by ID** (`/lookup.php?i={id}`)
   - User can tap a recipe to view its details
   - User can tap a link to watch the recipe's video tutorial
+  - User can share a recipe with friends
 - **TheMealDB API: Random meal** (`/random.php`)
   - User can tap a "Surprise Me" button to get a random recipe
 
@@ -87,6 +88,8 @@ Stretch Feature
   - => A list of their saved recipes appears, and it stays saved after the app is closed
 - **User taps "Watch video" on a recipe's detail screen**
   - => The recipe's YouTube tutorial opens
+- **User taps "Share" on a recipe's detail screen**
+  - => The phone's share sheet opens with the recipe name, ingredients, and a link
 
 ## Wireframes
 
@@ -105,7 +108,7 @@ For Milestone 2, we built out the app across three screens:
 
 - **Home:** search bar with a Name/Ingredient toggle, "Surprise Me" and "♥ Favorites" buttons, and a 2-column grid of categories loaded from TheMealDB
 - **Results:** a RecyclerView list of recipes for a search, category, or the user's Favorites
-- **Recipe detail:** photo, category and cuisine tags, full ingredient list, instructions, and a "Watch video" button
+- **Recipe detail:** photo, category and cuisine tags, full ingredient list, instructions, and "Watch video" and "Share" buttons
 
 Networking uses OkHttp with Gson to parse TheMealDB's JSON, images load with Glide, and Favorites are saved on the device with SharedPreferences (from the Unit 9 lab). The app uses a consistent custom orange theme across every screen.
 
@@ -113,7 +116,7 @@ Build progress GIFs coming soon.
 
 ## License
 
-Copyright **2026** **Kenny Benton, Layla Love, Jordan Williams**
+Copyright **2026** **Kenny Benton Jr, Layla Love, Jordan Williams**
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.

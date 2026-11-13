@@ -87,7 +87,8 @@ class DetailActivity : AppCompatActivity() {
         binding.progressBar.visibility = View.GONE
         binding.contentLayout.visibility = View.VISIBLE
 
-        binding.mealName.text = meal.str("strMeal")
+        val name = meal.str("strMeal")
+        binding.mealName.text = name
 
         // "Dessert · British"
         val tags = listOf(meal.str("strCategory"), meal.str("strArea"))
@@ -124,6 +125,29 @@ class DetailActivity : AppCompatActivity() {
                 startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(youtubeLink)))
             }
         }
+
+        // Share: opens the phone's share sheet (Messages, email, etc.)
+        binding.shareButton.setOnClickListener {
+            shareRecipe(name, ingredientLines, meal.str("strSource"), youtubeLink)
+        }
+    }
+
+    private fun shareRecipe(name: String, ingredientLines: List<String>, sourceLink: String, youtubeLink: String) {
+        val message = buildString {
+            append("Check out this recipe I found on MealMatch: $name\n\n")
+            append("Ingredients:\n")
+            append(ingredientLines.joinToString("\n"))
+            val link = sourceLink.ifEmpty { youtubeLink }
+            if (link.isNotEmpty()) {
+                append("\n\nFull recipe: $link")
+            }
+        }
+        val sendIntent = Intent(Intent.ACTION_SEND).apply {
+            type = "text/plain"
+            putExtra(Intent.EXTRA_SUBJECT, name)
+            putExtra(Intent.EXTRA_TEXT, message)
+        }
+        startActivity(Intent.createChooser(sendIntent, "Share recipe"))
     }
 
     private fun showError(message: String) {
