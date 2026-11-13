@@ -59,6 +59,11 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(this, DetailActivity::class.java))
         }
 
+        // Favorites: reuse the results screen in "favorites" mode
+        binding.favoritesButton.setOnClickListener {
+            openResults(ResultsActivity.TYPE_FAVORITES, "")
+        }
+
         loadCategories()
     }
 
