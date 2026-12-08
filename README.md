@@ -4,7 +4,6 @@
 
 Submitted by:
 - Kenny Benton Jr
-- Layla Love
 - Jordan Williams
 
 Time spent: 7 hours spent in total
