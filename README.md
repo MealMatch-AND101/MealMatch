@@ -51,18 +51,17 @@ The following EXTRA features are implemented:
 | Results list (RecyclerView) | Kenny Benton Jr | Nov 13 |
 | Recipe detail screen + Surprise Me | Kenny Benton Jr | Nov 13 |
 | Favorites, Share, Watch video (stretch) | Kenny Benton Jr | Nov 13 |
-| Build progress GIFs for project_spec.md | Layla Love | Nov 20 |
-| Demo video (2–4 min) | Layla Love | Nov 25 |
-| App testing + Demo Day presentation prep | Jordan Williams | Nov 27 |
+| Demo video (2–4 min) | Kenny Benton Jr | Nov 29 |
+| Build progress GIFs for project_spec.md | Jordan Williams | Dec 10 |
+| App testing + Demo Day presentation prep | Jordan Williams | Dec 10 |
 
 ## 🎥 Demo Video
 
 Here's a video that demos all of the app's implemented features:
 
-<!-- Replace VIDEO_ID with the YouTube video's ID once it's uploaded -->
-[![Video Demo](https://drive.google.com/file/d/11EtzVylD1tuFhtbWHZzOTN6Kqb1pXwCc/view?usp=sharing)
+**[▶️ Watch the MealMatch demo video](https://drive.google.com/file/d/11EtzVylD1tuFhtbWHZzOTN6Kqb1pXwCc/view?usp=sharing)**
 
-VIDEO created with **your chosen video tool**
+VIDEO created with macOS Screen Recording
 
 ## Notes
 
