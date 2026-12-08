@@ -30,7 +30,7 @@ The following REQUIRED files are included:
   - [x] Checked off 2+ completed features
   - [ ] 2+ Videos/GIFs of build progress
 
-- [ ] Our 🎥 Demo Video
+- [x] Our 🎥 Demo Video
   - [ ] We have also added the Demo Video Link to the Group Info Form on the course portal.
 
 The following EXTRA features are implemented:
@@ -61,7 +61,7 @@ The following EXTRA features are implemented:
 Here's a video that demos all of the app's implemented features:
 
 <!-- Replace VIDEO_ID with the YouTube video's ID once it's uploaded -->
-[![Video Demo](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Video Demo](https://drive.google.com/file/d/11EtzVylD1tuFhtbWHZzOTN6Kqb1pXwCc/view?usp=sharing)
 
 VIDEO created with **your chosen video tool**
 
