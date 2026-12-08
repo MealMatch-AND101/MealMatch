@@ -9,7 +9,7 @@
 
 ## App Overview
 
-### Description
+### Description 
 
 MealMatch helps users figure out what to cook. Users can search for recipes by name or by an ingredient they already have, browse recipes by category, and open any recipe to see a photo, the ingredient list, and step-by-step instructions. When they can't decide, a "Surprise Me" button pulls up a random recipe for inspiration. Users can also long-press any recipe to save it to their Favorites and share recipes with friends.
 
@@ -112,11 +112,19 @@ For Milestone 2, we built out the app across three screens:
 
 Networking uses OkHttp with Gson to parse TheMealDB's JSON, images load with Glide, and Favorites are saved on the device with SharedPreferences (from the Unit 9 lab). The app uses a consistent custom orange theme across every screen.
 
-Build progress GIFs coming soon.
+### Build Progress
+
+Browsing a category and opening a recipe:
+
+<img src="browse_flow.gif" width=300>
+
+Searching for a recipe and viewing its details:
+
+<img src="search_flow.gif" width=300>
 
 ## License
 
-Copyright **2026** **Kenny Benton Jr, Layla Love, Jordan Williams**
+Copyright **2026** **Kenny Benton Jr, Jordan Williams**
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
